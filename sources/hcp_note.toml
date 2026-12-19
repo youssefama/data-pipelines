@@ -1,0 +1,41 @@
+# Fiche de la source : HCP, note mensuelle sur les prix (PDF)
+
+[about]
+publisher = "Haut-Commissariat au Plan (HCP)"
+dataset = "Note d'information mensuelle sur l'indice des prix à la consommation"
+url = "https://www.hcp.ma"
+publication = "Mensuelle, vers le 20 du mois suivant"
+format = "PDF, une version française et une version arabe"
+license = "Données publiques du HCP, réutilisation libre en citant la source"
+[access]
+connector = "hcp"
+base_url = "{server}/hcp"
+timeout_s = 20
+min_interval_s = 0.1
+
+[extract]
+mode = "incremental"
+index_path = "/notes/index.json"
+[read]
+format = "pdf"
+only_files = "*_Fr.pdf"
+period_pattern = 'du mois d(?:e\s+|\W)([a-zéû]+\s+\d{4})'
+unit = "indice base 100 en 2017"
+
+[[read.tables]]
+start = "EVOLUTION PAR DIVISION"
+prefix = "NOTE_DIV_"
+month_offsets = [-12, 0]
+
+[[read.tables]]
+start = "EVOLUTION PAR VILLE"
+prefix = "NOTE_CITY_"
+month_offsets = [-1, 0]
+[controls]
+min_rows = 50
+max_rows = 1000
+[schedule]
+frequency = "monthly_window"
+first_day = 18
+last_day = 25
+alert_if_empty = false

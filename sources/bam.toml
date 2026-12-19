@@ -1,0 +1,49 @@
+# Fiche de la source : Bank Al-Maghrib, cours de change et courbe des taux
+
+[about]
+publisher = "Bank Al-Maghrib (BAM)"
+dataset = "Cours de change (cours virement) et courbe des taux des bons du Trésor"
+url = "https://apihelpdesk.centralbankofmorocco.ma"
+publication = "Chaque jour ouvré ; pas de cotation les jours fériés (réponse 204)"
+format = "JSON, API REST, clé dans l'en-tête Ocp-Apim-Subscription-Key"
+license = "Inscription au portail API de BAM ; citer Bank Al-Maghrib"
+[access]
+connector = "bam"
+base_url = "{server}/bam"
+secret_name = "BAM_API_KEY"
+auth_header = "Ocp-Apim-Subscription-Key"
+timeout_s = 10
+min_interval_s = 0.3          # quota : au plus 4 appels par seconde
+
+[extract]
+mode = "incremental"
+start_date = "2026-11-02"
+endpoints = [
+    { name = "cours", path = "/cours/Version1/api/CoursVirement", date_param = "date" },
+    { name = "courbe", path = "/mo/Version1/api/CourbeBDT", date_param = "dateCourbe" },
+]
+[read]
+format = "json"
+
+[[read.files]]
+match = "cours_*"
+records = ""
+series = "FX_{libDevise}_MAD"
+period = "date"
+value = "moyen"
+unit = "MAD pour {uniteDevise} {libDevise}"
+
+[[read.files]]
+match = "courbe_*"
+records = ""
+series = "BDT_{dateEcheance:.10}"
+period = "dateCourbe"
+value = "tauxMoyenPondere"
+unit = "%"
+[controls]
+min_rows = 1
+max_rows = 20000
+[schedule]
+frequency = "business_daily"
+holidays = ["2026-11-06", "2026-11-18", "2026-12-25"]
+alert_if_empty = true
