@@ -1,0 +1,28 @@
+# Supports de cours, archives et captures originales hors livrables
+/*.docx
+/*.pdf
+/*.zip
+/*.png
+/screens atelier 1/
+/atelier2/fraicheur.png
+
+var/
+.venv*/
+venv/
+env/
+.env
+.env.*
+*.pem
+*.key
+secrets.*
+__pycache__/
+*.py[cod]
+*.duckdb*
+.pytest_cache/
+*.tmp
+*.log
+~$*
+*~
+.ipynb_checkpoints/
+Thumbs.db
+.DS_Store
