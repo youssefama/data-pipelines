@@ -1,0 +1,25 @@
+RAPPORT DE QUALITÉ DE L'OBSERVATOIRE
+============================================================
+
+Lots préparés
+  bam         28 lots,  28 publié(s), 0 retenu(s),   477 lignes gardées
+  hcp_cpi      1 lots,   1 publié(s), 0 retenu(s),   593 lignes gardées
+  hcp_note     2 lots,   2 publié(s), 0 retenu(s),   117 lignes gardées
+  worldbank    1 lots,   1 publié(s), 0 retenu(s),   463 lignes gardées
+
+Quarantaine (lignes mises de côté, avec leur motif)
+
+Avertissements (lignes gardées, à surveiller)
+  inflation_plausible    plage        3   par exemple WB_FP.CPI.TOTL.ZG_TUR 2022-01-01
+  variation_journaliere  plage        2   par exemple FX_USD_MAD 2026-12-02
+
+Corrections appliquées (journal)
+  bam-20261204 FX_CAD_MAD 2026-12-04 : 0.0 remplacé par 6.3969, republié par BAM le 2026-12-05 (amazzal)
+  bam-20261204 FX_CHF_MAD 2026-12-04 : 0.0 remplacé par 11.6038, republié par BAM le 2026-12-05 (amazzal)
+  bam-20261204 FX_CNY_MAD 2026-12-04 : 0.0 remplacé par 1.2719, republié par BAM le 2026-12-05 (amazzal)
+
+Doublons écartés par la règle de survie
+  IPC_0112       1 ligne(s) écartée(s)
+  IPC_ENSEMBLE   2 ligne(s) écartée(s)
+
+Table propre : 1647 observations. Règles et référentiels utilisés : 57fb26c6226a

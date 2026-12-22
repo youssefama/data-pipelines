@@ -11251,7 +11251,7 @@
  ],
  "2026-12-02": [
   {
-   "libDevise": "EUR",
+   "libDevise": "EURO",
    "uniteDevise": 1,
    "moyen": 10.2921,
    "date": "2026-12-02T00:00:00"
@@ -11259,7 +11259,7 @@
   {
    "libDevise": "USD",
    "uniteDevise": 1,
-   "moyen": 8.8883,
+   "moyen": 9.6882,
    "date": "2026-12-02T00:00:00"
   },
   {
@@ -11282,8 +11282,8 @@
   },
   {
    "libDevise": "JPY",
-   "uniteDevise": 100,
-   "moyen": 6.112,
+   "uniteDevise": 1,
+   "moyen": 0.06112,
    "date": "2026-12-02T00:00:00"
   },
   {
@@ -11347,6 +11347,12 @@
    "uniteDevise": 1,
    "moyen": 2.4768,
    "date": "2026-12-03T00:00:00"
+  },
+  {
+   "libDevise": "XOF",
+   "uniteDevise": 100,
+   "moyen": 1.5685,
+   "date": "2026-12-03T00:00:00"
   }
  ],
  "2026-12-04": [
@@ -11371,13 +11377,13 @@
   {
    "libDevise": "CHF",
    "uniteDevise": 1,
-   "moyen": 11.6038,
+   "moyen": 0.0,
    "date": "2026-12-04T00:00:00"
   },
   {
    "libDevise": "CAD",
    "uniteDevise": 1,
-   "moyen": 6.3969,
+   "moyen": 0.0,
    "date": "2026-12-04T00:00:00"
   },
   {
@@ -11389,7 +11395,7 @@
   {
    "libDevise": "CNY",
    "uniteDevise": 1,
-   "moyen": 1.2719,
+   "moyen": 0.0,
    "date": "2026-12-04T00:00:00"
   },
   {
