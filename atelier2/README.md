@@ -1,6 +1,6 @@
 # Atelier 2 · Préparation et qualité des données
 
-Youssef Amazzal · Master Data & AI · INPT
+Youssef Amazzal
 
 [Réponses aux sept questions](REPONSES.md) · [Rapport après reconstruction](rapport.txt) · [Capture du test](captures/fraicheur.png)
 
