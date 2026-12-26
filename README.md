@@ -1,6 +1,6 @@
 # Data Pipelines
 
-**Observatoire macroéconomique du Maroc** · Youssef Amazzal · Master Data & AI, INPT
+**Observatoire macroéconomique du Maroc** · Youssef Amazzal · Master Data & AI
 
 Les ateliers partagent un entrepôt DuckDB. Le premier collecte les observations et leurs versions. Le deuxième ouvre cet entrepôt en lecture seule et publie les données contrôlées dans une base distincte.
 
